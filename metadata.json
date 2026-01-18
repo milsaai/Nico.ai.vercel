@@ -1,0 +1,8 @@
+{
+  "name": "Nico AI - Intelligent Digital Assistant",
+  "description": "A comprehensive AI platform for content creation, design, coding, web building, and planning, featuring Gemini-powered tools and advanced voice interaction.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
